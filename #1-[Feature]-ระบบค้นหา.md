@@ -38,3 +38,17 @@ Feature นี้จะทำการรับค่าและแสดงข
 | 3 | ระบบค้นหารับค่าได้ถูกต้อง | มีการรับค่าเพื่อไปใช้ในการค้นหารายการข้อมูล | รับค่าได้อย่างถูกต้อง |
 
 
+# Technical
+
+## Front-End
+
+### Components
+| No. | Component | Description |
+|---|---|---|
+| 1 | Explore | parent component ใหญ่ที่สุดของหน้า Explore Page |
+| 2 | SearchEng | ตัว component ที่ใช้ในการกรอกค่า |
+| 3 | Result | แสดงรายละเอียดในลักษณะ Card |
+| 4 | ResultCard | แสดงรายละเอียดของข้อมูลที่ได้ทำการค้นหา |
+
+
+
